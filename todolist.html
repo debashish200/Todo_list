@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steps</title>
+    <link rel="stylesheet" href="../../../bootstrap-5.0.2-dist/css/bootstrap.css">
+    <style>
+  body {
+    background: #f8f9fa;
+    font-family: Arial, sans-serif;
+    padding-top: 80px;
+  }
+  .navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+  .container {
+    max-width: 500px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+  #fixed-header {
+    position: sticky; /* keeps it fixed within container */
+    top: 0;
+    background: white;
+    z-index: 1000; /* keeps it above other content */
+    padding-top: 10px;
+  }
+  #taskslist-ele {
+    max-height: 350px; /* limit height */
+    overflow-y: auto;  /* scroll only this section */
+    padding: 3px;
+    margin: 0;
+  }
+  .btn {
+    border-radius: 12px;
+  }
+  li {
+    border-radius: 10px;
+  }
+</style>
+
+</head>
+
+<body>
+<nav class="navbar navbar-dark bg-dark fixed-top shadow-sm">
+  <div class="container justify-content-center">
+    <a class="navbar-brand fw-bold" href="#">📝 Jspider To-Do</a>
+  </div>
+</nav>
+    <div class="container mt-5">
+    <div id="fix-header">
+  <h1 class="text-center mb-4">📝 To-Do List</h1>
+  <form id="tsk-frm" class="d-flex mb-3">
+    <input type="text" id="tsk-ele" class="form-control me-2" placeholder="Enter a new task" required>
+    <button type="submit" class="btn btn-primary btn-lr">Add</button>
+  </form>
+  <div class="d-flex justify-content-between mb-4">
+    <button id="clear-all" class="btn btn-danger btn-sm float-end" onclick="clearAll()">Clear All</button>
+  </div>
+  </div>
+  <ul id="taskslist-ele" class="list-group"></ul>
+</div>
+
+<footer class="margin-buttom=1000px"></footer>
+    <script src="./todolist.js">
+    </script>
+</body>
+
+</html>
