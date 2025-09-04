@@ -61,16 +61,5 @@ function clearAll() {
     }
 
 }
-/*taskform.addEventListener('submit',function(env)
-{
-    env.preventDefault();
 
-    let task=document.getElementById('tsk-ele').value;
-    let tasklist=[]
-
-    tasklist.unshift(task);
-    localStorage.setItem('tasks',tasklist);
-
-
-    console.log(task);
-})*/
+//finished
